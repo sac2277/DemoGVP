@@ -68,3 +68,17 @@ closeBtn.addEventListener("click", () => {
         window.close();
     }
 });
+function addStudent() {
+    let name = document.getElementById("studentName").value;
+    let li = document.createElement("li");
+    li.textContent = name;
+
+    let btn = document.createElement("button");
+    btn.textContent = "Delete";
+    btn.onclick = function () {
+        li.remove();
+    };
+
+    li.appendChild(btn);
+    document.getElementById("studentList").appendChild(li);
+}
